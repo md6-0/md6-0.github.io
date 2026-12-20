@@ -13,7 +13,7 @@ const CONTACTO = [
 ];
 
 // Repos que no se listan: este mismo sitio, el README del perfil y los destacados (ya están arriba).
-const OCULTOS = new Set([`${USUARIO}.github.io`, USUARIO, "TFG-GeoData.gl", "videogames-backlog-app", "The-endless-deck", "alineaciones-pachangas", "TFM-mision-lucentum"].map((n) => n.toLowerCase()));
+const OCULTOS = new Set([`${USUARIO}.github.io`, USUARIO, "TFG-GeoData.gl", "videogames-backlog-app", "The-endless-deck", "alineaciones-pachangas", "mis-plantas", "TFM-mision-lucentum"].map((n) => n.toLowerCase()));
 
 // Orden en la página: primero estos, en este orden; el resto (también los repos
 // nuevos) va detrás, del más reciente al más antiguo.
@@ -35,6 +35,7 @@ const NOMBRES = {
   "TFW-Studios-web": "TFW Studios · web",
   "The-endless-deck": "The Endless Deck",
   "alineaciones-pachangas": "Mi pachanga",
+  "mis-plantas": "Mis plantas",
   "Aparcapp": "Aparcapp",
   "Prueba-tecnica-maquetacion-frontend": "Prueba técnica de maquetación",
   "Nonstap-Hackathon-2019": "Nonstap · Hackathon 2019",
